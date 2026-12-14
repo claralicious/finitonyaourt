@@ -38,7 +38,7 @@ FiniTonYaourt t'aide à suivre ce qu'il y a dans ton frigo, éviter le gaspillag
 ## 🐳 Installation avec Docker
 
 ```bash
-git clone https://github.com/tarto-dev/finitonyaourt.git
+git clone https://github.com/claralicious/finitonyaourt.git
 cd finitonyaourt
 
 # Builder l'image Docker
@@ -59,7 +59,7 @@ Le projet est accessible sur http://localhost:8501 une fois démarré.
 ## ⚙️ Installation (sans Docker) 
 
 ```bash
-git clone https://github.com/tarto-dev/finitonyaourt.git
+git clone https://github.com/claralicious/finitonyaourt.git
 cd finitonyaourt
 python3 -m venv venv
 source venv/bin/activate  # ou venv\Scripts\activate sur Windows
